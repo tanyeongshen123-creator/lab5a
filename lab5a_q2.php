@@ -19,7 +19,7 @@
             ],
             [
                 'name' => 'Raju',
-                'program' => 'BIt',
+                'program' => 'BIT',
                 'age' => 22
             ]
         ];
